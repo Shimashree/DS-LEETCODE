@@ -10,6 +10,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shimashree/DS-LEETCODE/tree/master/0032-longest-valid-parentheses) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Shimashree/DS-LEETCODE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Queue
 |  |
@@ -39,4 +40,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0236-lowest-common-ancestor-of-a-binary-tree](https://github.com/Shimashree/DS-LEETCODE/tree/master/0236-lowest-common-ancestor-of-a-binary-tree) |
+## String
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shimashree/DS-LEETCODE/tree/master/0032-longest-valid-parentheses) |
+## Dynamic Programming
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shimashree/DS-LEETCODE/tree/master/0032-longest-valid-parentheses) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0032-longest-valid-parentheses](https://github.com/Shimashree/DS-LEETCODE/tree/master/0032-longest-valid-parentheses) |
 <!---LeetCode Topics End-->
