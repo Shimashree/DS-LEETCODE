@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0705-design-hashset](https://github.com/Shimashree/DS-LEETCODE/tree/master/0705-design-hashset) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Shimashree/DS-LEETCODE/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/Shimashree/DS-LEETCODE/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Stack
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0021-merge-two-sorted-lists](https://github.com/Shimashree/DS-LEETCODE/tree/master/0021-merge-two-sorted-lists) |
+| [0705-design-hashset](https://github.com/Shimashree/DS-LEETCODE/tree/master/0705-design-hashset) |
 ## Recursion
 |  |
 | ------- |
@@ -67,4 +69,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/Shimashree/DS-LEETCODE/tree/master/0950-reveal-cards-in-increasing-order) |
+## Hash Table
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shimashree/DS-LEETCODE/tree/master/0705-design-hashset) |
+## Design
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shimashree/DS-LEETCODE/tree/master/0705-design-hashset) |
+## Hash Function
+|  |
+| ------- |
+| [0705-design-hashset](https://github.com/Shimashree/DS-LEETCODE/tree/master/0705-design-hashset) |
 <!---LeetCode Topics End-->
