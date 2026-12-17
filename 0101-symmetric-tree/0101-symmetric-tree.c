@@ -1,0 +1,26 @@
+#include <stdbool.h>
+#include <stddef.h>
+
+// Definition for a binary tree node (already provided by LeetCode):
+// struct TreeNode {
+//     int val;
+//     struct TreeNode *left;
+//     struct TreeNode *right;
+// };
+
+bool isMirror(struct TreeNode* left, struct TreeNode* right) {
+    if (left == NULL && right == NULL) {
+        return true;
+    }
+    if (left == NULL || right == NULL || left->val != right->val) {
+        return false;
+    }
+    return isMirror(left->left, right->right) && isMirror(left->right, right->left);
+}
+
+bool isSymmetric(struct TreeNode* root) {
+    if (root == NULL) {
+        return true;
+    }
+    return isMirror(root->left, root->right);
+}
